@@ -138,3 +138,18 @@ footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;border
 @media(prefers-reduced-motion:reduce){
   .contact-link{transition:none}
 }
+
+/* Portrait project captures: taller, centred, and never distorted */
+.project-image.portrait-preview{
+  height:clamp(380px,38vw,480px);
+  object-fit:contain;
+  object-position:center;
+  padding:14px;
+  background:radial-gradient(ellipse at center,rgba(105,119,140,.16),rgba(5,7,10,.72) 72%);
+}
+@media(max-width:700px){
+  .project-image.portrait-preview{
+    height:clamp(380px,112vw,460px);
+    padding:12px;
+  }
+}
